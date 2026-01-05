@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.old
+
+# Logs
+*.log
+
+# Environment files (just in case)
+.env
+.env.local
+*.secret
+
+# Personal notes
+notes.txt
+TODO.md
+NOTES.md
